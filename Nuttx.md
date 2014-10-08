@@ -25,7 +25,7 @@ buildroot's instructions say to unpack the buildroot package next to the NuttX f
 Ex:
 ```
 cd nuttx-code/misc/buildroot
-cp configs/cortexm4f-eabi-defconfig-4.7.3 .config
+cp configs/cortexm3-eabi-defconfig-4.6.3 .config
 make oldconfig
 make
 ```
