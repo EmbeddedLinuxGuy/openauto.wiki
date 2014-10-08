@@ -18,7 +18,11 @@ Use NuttX's hacked version of buildroot to build.  Install the following Ubuntu 
 * bison
 * flex
 * gettext
-* makeinfo
+* gperf
+* libgmp-dev
+* libmpfr-dev
+* libmpc-dev
+* libncurses-dev
 
 buildroot's instructions say to unpack the buildroot package next to the NuttX folder, but buildroot itself indicates that it wants to be one folder deeper.  The NuttX package also comes with misc/buildroot next to nuttx, so I moved my downloaded version of buildroot there.
 
