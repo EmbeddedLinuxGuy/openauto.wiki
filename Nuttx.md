@@ -11,11 +11,15 @@ Use NuttX's hacked version of buildroot to build.  Install the following Ubuntu 
 * g++
 * bison
 * flex
+* gettext
+* makeinfo
 
 buildroot's instructions say to unpack the buildroot package next to the NuttX folder, but buildroot itself indicates that it wants to be one folder deeper.  The NuttX package also comes with misc/buildroot next to nuttx, so I moved my downloaded version of buildroot there.
 
 Ex:
-`cd nuttx-code/misc/buildroot`
-`cp configs/cortexm4f-eabi-defconfig-4.7.3 .config`
-`make oldconfig`
-`make`
+```
+cd nuttx-code/misc/buildroot
+cp configs/cortexm4f-eabi-defconfig-4.7.3 .config
+make oldconfig
+make
+```
