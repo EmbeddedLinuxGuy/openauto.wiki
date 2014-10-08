@@ -14,6 +14,8 @@ Provably correct microcontroller software with sel4 and Coq
 
 Interpreted language support (JavaScript, etc) for microcontrollers
 
+Smart Device Description Language (SDDL) and sensor communication DSL
+
 # Development Boards
 
 ## Cortex-M4
