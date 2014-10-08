@@ -9,6 +9,7 @@ cd tools
 
 Ex:
 `./configure.sh stm32f429i-disco/usbmsc`
+`./configure.sh stm32f4discovery/usbnsh`
 
 Use NuttX's hacked version of buildroot to build.  Install the following Ubuntu packages:
 * g++
