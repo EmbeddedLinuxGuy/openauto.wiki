@@ -33,6 +33,10 @@ ROS Master port to Cortex-M4
 * Infineon XMC1300 Boot Kit
 * Infineon XMC2GO XMC1100
 
+## Non-ARM
+* Intel Galileo Gen 2
+* Educato (Arduino UNO clone)
+
 # Debugger
 
 * Tag-Connect Black Sphere
