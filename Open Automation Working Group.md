@@ -8,13 +8,15 @@ Evaluating Zinc.RS Rust stack for STM32F4 Discovery
 
 Definition of 4-layer IoT stack (device, gateway, network, cloud)
 
-Live firmware update infrastructure
+Live (over the air) firmware update infrastructure
 
-Provably correct microcontroller software with sel4 and Coq
+Provably correct microcontroller software with Sel4 and Coq
 
 Interpreted language support (JavaScript, etc) for microcontrollers
 
 Smart Device Description Language (SDDL) and sensor communication DSL
+
+3D printing of custom enclosures
 
 # Development Boards
 
