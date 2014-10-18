@@ -5,6 +5,17 @@ Download the NuttX source code from [http://nuttx.org/doku.php?id=downloads](htt
 Download an arm-none toolchain.  For Ubuntu, follow the instructions [here](https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded).
 For general instructions, go [here](https://launchpad.net/gcc-arm-embedded).
 
+You will need the following packages:
+* gperf
+* lex or flex
+* yacc or bison
+
+[Download the latest kconfig-frontends](http://ymorin.is-a-geek.org/download/kconfig-frontends/kconfig-frontends-3.10.0.0.tar.bz2).  `./configure && make && make install`
+
+Run `sudo ldconfig` (not sure if the directory you run it from matters).
+
+Back in nuttx-code/nuttx, run `make menuconfig` and set Build Setup -> Build Host Platform to Linux.
+
 # Building a toolchain to compile programs for NuttX?
 
 http://sourceforge.net/p/nuttx/git/ci/master/tree/nuttx/README.txt
