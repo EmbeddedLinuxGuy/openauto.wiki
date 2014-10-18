@@ -12,9 +12,17 @@ You will need the following packages:
 
 [Download the latest kconfig-frontends](http://ymorin.is-a-geek.org/download/kconfig-frontends/kconfig-frontends-3.10.0.0.tar.bz2).  `./configure && make && make install`
 
-Run `sudo ldconfig` (not sure if the directory you run it from matters).
+Run `ldconfig` (not sure if the directory you run it from matters).
 
 Back in nuttx-code/nuttx, run `make menuconfig` and set Build Setup -> Build Host Platform to Linux.
+
+#Flashing the Board
+
+`sudo apt-get install autoconf libusb-1.0.0-dev pkg-config autotools-dev`
+
+`git clone git://github.com/texane/stlink.git`
+
+`./autogen.sh && ./configure && make`
 
 # Building a toolchain to compile programs for NuttX?
 
