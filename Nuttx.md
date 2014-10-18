@@ -1,5 +1,7 @@
 # Compiling NuttX
 
+Download the NuttX source code from [http://nuttx.org/doku.php?id=downloads](http://nuttx.org/doku.php?id=downloads).
+
 Download an arm-none toolchain.  For Ubuntu, follow the instructions [here](https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded).
 For general instructions, go [here](https://launchpad.net/gcc-arm-embedded).
 
