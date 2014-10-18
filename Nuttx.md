@@ -1,6 +1,6 @@
 # Compiling NuttX
 
-For Ubuntu, following the instructions [here](https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded).
+Download an arm-none toolchain.  For Ubuntu, follow the instructions [here](https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded).
 For general instructions, go [here](https://launchpad.net/gcc-arm-embedded).
 
 # Building a toolchain to compile programs for NuttX?
