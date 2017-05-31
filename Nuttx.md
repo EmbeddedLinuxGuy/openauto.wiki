@@ -10,7 +10,9 @@ You will need the following packages:
 * lex or flex
 * yacc or bison
 
-[Download the latest kconfig-frontends](http://ymorin.is-a-geek.org/download/kconfig-frontends/kconfig-frontends-3.10.0.0.tar.bz2).  `./configure && make && make install`
+[Download the latest kconfig-frontends](http://ymorin.is-a-geek.org/download/).
+
+`./configure && make && make install`
 
 Run `ldconfig` (not sure if the directory you run it from matters).
 
